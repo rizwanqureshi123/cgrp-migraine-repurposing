@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+report/*_gdoc_import.md
+report/payload_gz_b64.txt
+report/compact_3d_payload.json
+report/gdrive_links.json
+report/*.zip
+data/receptors/3N7R.pdb
+data/receptors/3N7S.pdb
+data/receptors/6ZHO.pdb
+data/receptors/6ZIS.pdb
+data/receptors/4RWG.pdb
+results/validation/*.sdf

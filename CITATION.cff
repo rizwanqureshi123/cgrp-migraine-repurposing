@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this computational drug repurposing pipeline or dataset, please cite it as below."
+title: "In Silico Drug Repurposing Against Human CGRP Receptor (CLR-RAMP1) for Migraine"
+version: 1.0.0
+date-released: 2026-12-27
+authors:
+  - family-names: Habiba
+    given-names: Hafsa
+    affiliation: "Faculty of Pharmacy, Department of Basic Medical Sciences, Salim Habib University, Karachi, Pakistan"
+  - family-names: Ahmed
+    given-names: Hammad
+    affiliation: "Faculty of Pharmacy, Department of Basic Medical Sciences, Salim Habib University, Karachi, Pakistan"
+  - family-names: Qureshi
+    given-names: Rizwan
+    affiliation: "Co-Supervisor (Computational Analysis)"
+  - family-names: Azhar
+    given-names: Mudassar
+    affiliation: "Co-Supervisor"
+keywords:
+  - migraine
+  - CGRP receptor
+  - CLR-RAMP1
+  - drug repurposing
+  - molecular docking
+  - AutoDock Vina
+  - Vinardo
+license: MIT

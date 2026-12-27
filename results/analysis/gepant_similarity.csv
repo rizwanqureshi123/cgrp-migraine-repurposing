@@ -1,0 +1,14 @@
+ligand,group,morgan_Rimegepant,maccs_Rimegepant,pharm2d_Rimegepant,morgan_Ubrogepant,maccs_Ubrogepant,pharm2d_Ubrogepant,morgan_Atogepant,maccs_Atogepant,pharm2d_Atogepant,morgan_Telcagepant,maccs_Telcagepant,pharm2d_Telcagepant,morgan_Olcegepant,maccs_Olcegepant,pharm2d_Olcegepant,mean_gen2_morgan,mean_gen2_maccs,mean_gen2_pharm2d
+Loratadine,candidate_small_molecule,0.192,0.584,0.029,0.167,0.474,0.049,0.171,0.487,0.045,0.163,0.545,0.027,0.165,0.532,0.029,0.177,0.515,0.041
+Desloratadine,candidate_small_molecule,0.116,0.44,0.014,0.129,0.384,0.025,0.135,0.397,0.027,0.112,0.479,0.012,0.119,0.466,0.015,0.126,0.407,0.022
+Candesartan,candidate_small_molecule,0.116,0.613,0.085,0.147,0.584,0.127,0.123,0.577,0.126,0.113,0.595,0.065,0.11,0.542,0.072,0.129,0.591,0.113
+Sunitinib,candidate_small_molecule,0.107,0.56,0.076,0.128,0.632,0.148,0.133,0.645,0.144,0.114,0.641,0.064,0.111,0.585,0.07,0.123,0.612,0.123
+Domperidone,candidate_small_molecule,0.232,0.789,0.171,0.116,0.714,0.164,0.112,0.729,0.172,0.237,0.851,0.169,0.177,0.775,0.154,0.153,0.744,0.169
+Ketoconazole,candidate_small_molecule,0.125,0.646,0.1,0.135,0.6,0.145,0.14,0.613,0.149,0.131,0.63,0.102,0.189,0.634,0.091,0.133,0.62,0.131
+Rimegepant,reference_gepant,1.0,1.0,1.0,0.164,0.701,0.232,0.197,0.714,0.282,0.505,0.849,0.476,0.19,0.756,0.323,0.454,0.805,0.505
+Ubrogepant,reference_gepant,0.164,0.701,0.232,1.0,1.0,1.0,0.812,0.984,0.755,0.239,0.829,0.239,0.162,0.688,0.219,0.659,0.895,0.662
+Atogepant,reference_gepant,0.197,0.714,0.282,0.812,0.984,0.755,1.0,1.0,1.0,0.274,0.843,0.278,0.157,0.701,0.261,0.669,0.899,0.679
+Telcagepant,reference_gepant,0.505,0.849,0.476,0.239,0.829,0.239,0.274,0.843,0.278,1.0,1.0,1.0,0.234,0.787,0.368,0.339,0.84,0.331
+Olcegepant,reference_gepant,0.19,0.756,0.323,0.162,0.688,0.219,0.157,0.701,0.261,0.234,0.787,0.368,1.0,1.0,1.0,0.17,0.715,0.268
+Octreotide,candidate_peptide,0.106,0.517,0.276,0.122,0.543,0.181,0.119,0.537,0.225,0.119,0.536,0.292,0.193,0.598,0.47,0.116,0.532,0.227
+Pentagastrin,reference_peptide,0.084,0.54,0.088,0.111,0.512,0.116,0.092,0.506,0.131,0.09,0.506,0.106,0.179,0.547,0.164,0.096,0.519,0.112

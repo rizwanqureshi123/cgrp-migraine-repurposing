@@ -1,0 +1,10 @@
+pdb_id,ligand,ccd_id,mode,scoring_function,top1_affinity_kcal_mol,top1_rmsd_A,top1_core_rmsd_A,best_rmsd_A,best_rmsd_pose,best_core_rmsd_A,pass_top1_2A,pass_top3_2A,pass_core_2A,pose_file,elapsed_s
+3N7R,Telcagepant,N7R,unbiased_rdkit,vina,-10.454,3.319,3.319,1.854,4,1.854,False,False,False,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7R_Telcagepant_vina.pdbqt,
+3N7R,Telcagepant,N7R,unbiased_rdkit,vinardo,-7.25,3.335,3.335,2.776,7,2.776,False,False,False,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7R_Telcagepant_vinardo.pdbqt,
+3N7S,Olcegepant,3N6,unbiased_rdkit,vina,-10.009,8.375,8.444,5.063,2,4.928,False,False,False,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7S_Olcegepant_vina.pdbqt,
+3N7R,Telcagepant,N7R,crystal_ring,vina,-11.939,0.413,0.413,0.413,1,0.413,True,True,True,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7R_Telcagepant_crystal_ring_vina.pdbqt,31.2
+3N7R,Telcagepant,N7R,crystal_ring,vinardo,-9.138,0.584,0.584,0.584,1,0.584,True,True,True,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7R_Telcagepant_crystal_ring_vinardo.pdbqt,36.2
+6ZHO,QLQ_6ZHO,QLQ,crystal_ring,vina,-12.373,0.823,0.795,0.823,1,0.795,True,True,True,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_6ZHO_QLQ_6ZHO_crystal_ring_vina.pdbqt,111.2
+6ZHO,QLQ_6ZHO,QLQ,crystal_ring,vinardo,-8.844,0.926,0.857,0.926,1,0.857,True,True,True,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_6ZHO_QLQ_6ZHO_crystal_ring_vinardo.pdbqt,131.7
+6ZHO,QLQ_6ZHO,QLQ,unbiased_rdkit,vina,-11.416,9.87,9.879,6.591,12,6.822,False,False,False,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_6ZHO_QLQ_6ZHO_unbiased_rdkit_vina.pdbqt,101.1
+3N7S,Olcegepant,3N6,crystal_ring,vina,-10.192,1.254,1.275,1.254,1,1.275,True,True,True,/home/antigravity/hafsa_cgrp_docking/results/validation/redock_3N7S_Olcegepant_crystal_ring_vina.pdbqt,101.6

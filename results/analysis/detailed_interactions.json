@@ -1,0 +1,3136 @@
+{
+  "3N7R_Telcagepant_crystal": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 3,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 4,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:GLY71",
+      "A:THR122",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:GLY71": "O-N (3.24A)",
+      "A:THR122": "O-N (2.69A)",
+      "A:TRP72": "NE1-O (3.22A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [
+      "A:TRP72"
+    ],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ]
+  },
+  "3N7R_Loratadine_vina": {
+    "n_clr_contacts": 6,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 8,
+    "key_gepant_pct": 38.1,
+    "n_hbonds": 0,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [],
+    "hbond_details": {},
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "B:TRP74(offset)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [
+      "B:TRP84"
+    ],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.412
+  },
+  "3N7R_Desloratadine_vina": {
+    "n_clr_contacts": 4,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 7,
+    "key_gepant_pct": 33.3,
+    "n_hbonds": 0,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [],
+    "hbond_details": {},
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "B:TRP74(offset)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:TRP72",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:TRP72",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.375
+  },
+  "3N7R_Candesartan_vina": {
+    "n_clr_contacts": 9,
+    "n_ramp1_contacts": 2,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 10,
+    "key_gepant_pct": 47.6,
+    "n_hbonds": 1,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 3,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.01A)"
+    },
+    "salt_bridges_res": [
+      "A:ARG119"
+    ],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.529
+  },
+  "3N7R_Sunitinib_vina": {
+    "n_clr_contacts": 6,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 2,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ASP70": "O-N (2.93A)",
+      "A:GLY71": "O-N (3.44A)",
+      "A:TRP72": "NE1-N (3.22A)",
+      "B:TRP84": "O-O (2.97A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "B:TRP74"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.625
+  },
+  "3N7R_Domperidone_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 14,
+    "key_gepant_pct": 66.7,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 2,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NE-O (3.1A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(parallel)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:TRP72"
+    ],
+    "halogen_res": [
+      "A:THR122"
+    ],
+    "hydrophobic_res": [
+      "A:MET42",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.812
+  },
+  "3N7R_Ketoconazole_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 5,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "A:THR120",
+      "A:THR122",
+      "A:TRP72",
+      "B:ARG67",
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "A:THR120": "O-N (3.33A)",
+      "A:THR122": "N-N (3.12A)",
+      "A:TRP72": "NE1-O (3.27A)",
+      "B:ARG67": "O-O (2.83A)",
+      "B:ASP71": "N-O (3.2A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ARG67",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.875
+  },
+  "3N7R_Rimegepant_vina": {
+    "n_clr_contacts": 7,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 2,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 4,
+    "n_cation_pi": 3,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "A:GLY71",
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "A:GLY71": "O-N (3.17A)",
+      "B:ASP71": "OD2-N (3.22A)"
+    },
+    "salt_bridges_res": [
+      "B:ASP71"
+    ],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "B:TRP74(T-shaped)",
+      "B:TRP74(offset)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "B:ARG67",
+      "B:TRP74"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:MET42",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR37",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.688
+  },
+  "3N7R_Ubrogepant_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 14,
+    "key_gepant_pct": 66.7,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.38A)",
+      "A:THR122": "O-N (2.77A)",
+      "A:TRP121": "NE1-N (3.25A)",
+      "A:TRP72": "NE1-N (2.91A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(offset)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(offset)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.667
+  },
+  "3N7R_Atogepant_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 17,
+    "key_gepant_pct": 81.0,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 13,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.29A)",
+      "A:THR122": "O-N (3.04A)",
+      "A:TRP121": "NE1-N (3.37A)",
+      "A:TRP72": "NE1-N (2.88A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.833
+  },
+  "3N7R_Telcagepant_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 6,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 18,
+    "key_gepant_pct": 85.7,
+    "n_hbonds": 3,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 1,
+    "n_cation_pi": 2,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 11,
+    "hbonds_res": [
+      "A:THR120",
+      "A:THR122",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:THR120": "O-N (2.76A)",
+      "A:THR122": "OG1-O (3.07A)",
+      "A:TRP72": "NE1-N (3.23A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:LYS103"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:TRP72",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LYS103",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LYS103",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.789
+  },
+  "3N7R_Olcegepant_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 5,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 3,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:SER117",
+      "A:TYR124",
+      "B:CYS82",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-O (3.25A)",
+      "A:SER117": "OG-N (2.85A)",
+      "A:TYR124": "O-N (3.36A)",
+      "B:CYS82": "O-O (2.81A)",
+      "B:TRP84": "O-O (3.21A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "B:TRP74(T-shaped)",
+      "B:TRP74(offset)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:HIS114",
+      "A:TRP121"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:MET42",
+      "A:PHE95",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:GLY71",
+      "A:HIS114",
+      "A:MET42",
+      "A:PHE95",
+      "A:SER117",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:CYS82",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:GLY71",
+      "A:HIS114",
+      "A:MET42",
+      "A:PHE95",
+      "A:SER117",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:CYS82",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.476
+  },
+  "3N7S_Loratadine_vina": {
+    "n_clr_contacts": 9,
+    "n_ramp1_contacts": 0,
+    "bridges_heterodimer": false,
+    "n_key_gepant_residues": 7,
+    "key_gepant_pct": 33.3,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 1,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 3,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.14A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122"
+    ],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:THR120",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "telcagepant_pocket_jaccard": 0.333
+  },
+  "3N7S_Desloratadine_vina": {
+    "n_clr_contacts": 8,
+    "n_ramp1_contacts": 0,
+    "bridges_heterodimer": false,
+    "n_key_gepant_residues": 7,
+    "key_gepant_pct": 33.3,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 1,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 3,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.21A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122"
+    ],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:LYS103",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "telcagepant_pocket_jaccard": 0.353
+  },
+  "3N7S_Candesartan_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 12,
+    "key_gepant_pct": 57.1,
+    "n_hbonds": 1,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 2,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (2.95A)"
+    },
+    "salt_bridges_res": [
+      "A:ARG119"
+    ],
+    "pi_stack_res": [
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.647
+  },
+  "3N7S_Sunitinib_vina": {
+    "n_clr_contacts": 6,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [
+      "A:ASP70",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:ASP70": "O-N (3.08A)",
+      "A:TRP72": "NE1-N (3.17A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.625
+  },
+  "3N7S_Domperidone_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 4,
+    "n_cation_pi": 2,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:ARG119",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.49A)",
+      "B:TRP84": "O-O (3.42A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(T-shaped)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(offset)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:TRP72"
+    ],
+    "halogen_res": [
+      "A:THR122"
+    ],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:MET42",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.765
+  },
+  "3N7S_Ketoconazole_vina": {
+    "n_clr_contacts": 12,
+    "n_ramp1_contacts": 6,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 16,
+    "key_gepant_pct": 76.2,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 1,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 5,
+    "hbonds_res": [
+      "A:THR122",
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "A:THR122": "N-O (3.21A)",
+      "B:ASP71": "N-N (3.31A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG38"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:ILE41",
+      "A:LEU34",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.737
+  },
+  "3N7S_Rimegepant_vina": {
+    "n_clr_contacts": 6,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 10,
+    "key_gepant_pct": 47.6,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:GLY71",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:GLY71": "O-N (3.06A)",
+      "A:TRP72": "NE1-N (3.31A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:LEU34",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:LEU34",
+      "A:MET42",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:LEU34",
+      "A:MET42",
+      "A:TRP72",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.625
+  },
+  "3N7S_Ubrogepant_vina": {
+    "n_clr_contacts": 12,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 4,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.43A)",
+      "A:THR122": "O-N (2.83A)",
+      "A:TRP72": "NE1-N (3.24A)",
+      "B:TRP84": "O-N (3.3A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.722
+  },
+  "3N7S_Atogepant_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 17,
+    "key_gepant_pct": 81.0,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 13,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (3.43A)",
+      "A:THR122": "O-N (2.81A)",
+      "A:TRP72": "NE1-N (3.13A)",
+      "B:TRP84": "O-N (3.36A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:ARG38"
+    ],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.833
+  },
+  "3N7S_Telcagepant_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 10,
+    "key_gepant_pct": 47.6,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 2,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:GLN33",
+      "A:LEU34"
+    ],
+    "hbond_details": {
+      "A:GLN33": "OE1-N (3.28A)",
+      "A:LEU34": "N-O (3.3A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [
+      "A:GLY71",
+      "B:TRP84"
+    ],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLN33",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLN33",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.333
+  },
+  "3N7S_Olcegepant_vina": {
+    "n_clr_contacts": 15,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 16,
+    "key_gepant_pct": 76.2,
+    "n_hbonds": 6,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 2,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLN33",
+      "A:THR37",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ASP70": "O-N (3.14A)",
+      "A:ASP94": "OD2-O (2.69A)",
+      "A:GLN33": "OE1-N (3.14A)",
+      "A:THR37": "OG1-N (3.07A)",
+      "A:TRP72": "NE1-O (3.24A)",
+      "B:TRP84": "O-O (3.43A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:PHE92(parallel)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(T-shaped)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:PHE92"
+    ],
+    "halogen_res": [
+      "A:ASP94"
+    ],
+    "hydrophobic_res": [
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "B:TRP74"
+    ],
+    "clr_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLN33",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "A:TYR91"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLN33",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP72",
+      "A:TYR124",
+      "A:TYR91",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.522
+  },
+  "6ZHO_Loratadine_vina": {
+    "n_clr_contacts": 5,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 8,
+    "key_gepant_pct": 38.1,
+    "n_hbonds": 0,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [],
+    "hbond_details": {},
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "B:TRP74(offset)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP72",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.333
+  },
+  "6ZHO_Desloratadine_vina": {
+    "n_clr_contacts": 8,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 3,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 4,
+    "hbonds_res": [
+      "A:ARG119"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH1-N (3.17A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(offset)",
+      "A:TRP121(parallel)",
+      "A:TRP72(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.529
+  },
+  "6ZHO_Candesartan_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 2,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 12,
+    "key_gepant_pct": 57.1,
+    "n_hbonds": 2,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 3,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:ARG119",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-N (2.9A)",
+      "B:TRP84": "O-N (3.36A)"
+    },
+    "salt_bridges_res": [
+      "A:ARG119"
+    ],
+    "pi_stack_res": [
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.647
+  },
+  "6ZHO_Sunitinib_vina": {
+    "n_clr_contacts": 6,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 4,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 5,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "A:ASP70",
+      "A:TRP72",
+      "B:ASP71",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ASP70": "O-N (2.69A)",
+      "A:TRP72": "NE1-N (3.22A)",
+      "B:ASP71": "OD1-N (2.88A)",
+      "B:TRP84": "O-O (3.31A)"
+    },
+    "salt_bridges_res": [
+      "B:ASP71"
+    ],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(offset)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.625
+  },
+  "6ZHO_Domperidone_vina": {
+    "n_clr_contacts": 7,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 7,
+    "hbonds_res": [
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:TRP72": "NE1-N (3.32A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(parallel)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:MET42",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:MET42",
+      "A:PHE92",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:MET42",
+      "A:PHE92",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.625
+  },
+  "6ZHO_Ketoconazole_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 13,
+    "key_gepant_pct": 61.9,
+    "n_hbonds": 2,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:THR122",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:THR122": "N-N (3.01A)",
+      "A:TRP72": "NE1-O (3.42A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(parallel)",
+      "B:TRP74(offset)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:ILE41",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.75
+  },
+  "6ZHO_Rimegepant_vina": {
+    "n_clr_contacts": 8,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 11,
+    "key_gepant_pct": 52.4,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 2,
+    "n_hydrophobic_res": 6,
+    "hbonds_res": [
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "B:ASP71": "OD1-N (2.67A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(T-shaped)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(T-shaped)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:ASP70",
+      "A:TRP72"
+    ],
+    "hydrophobic_res": [
+      "A:ASP70",
+      "A:GLY71",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:TRP74"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.733
+  },
+  "6ZHO_Ubrogepant_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 13,
+    "key_gepant_pct": 61.9,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 1,
+    "n_hydrophobic_res": 8,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH1-N (3.47A)",
+      "A:THR122": "O-N (2.91A)",
+      "A:TRP72": "NE1-O (3.21A)",
+      "B:TRP84": "O-N (3.44A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(offset)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:ARG38"
+    ],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "B:HIS75",
+      "B:TRP74"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:HIS75",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:HIS75",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.667
+  },
+  "6ZHO_Atogepant_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 13,
+    "key_gepant_pct": 61.9,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 5,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 2,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:THR122",
+      "A:TRP72",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH1-N (3.48A)",
+      "A:THR122": "O-N (2.89A)",
+      "A:TRP72": "NE1-O (3.22A)",
+      "B:TRP84": "O-N (3.48A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "A:TRP72(parallel)",
+      "A:TYR124(T-shaped)",
+      "B:TRP74(offset)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [
+      "A:ARG38",
+      "B:ASP71"
+    ],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "B:ASP71",
+      "B:HIS75",
+      "B:TRP74"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:HIS75",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:HIS75",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.667
+  },
+  "6ZHO_Telcagepant_vina": {
+    "n_clr_contacts": 10,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 2,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "B:ASP71": "OD1-N (3.11A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(offset)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [
+      "A:ARG119",
+      "A:ASP70"
+    ],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:PRO85"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ARG67",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.765
+  },
+  "6ZHO_Olcegepant_vina": {
+    "n_clr_contacts": 16,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 19,
+    "key_gepant_pct": 90.5,
+    "n_hbonds": 5,
+    "n_salt_bridges": 1,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 11,
+    "hbonds_res": [
+      "A:ASN128",
+      "A:ASP70",
+      "A:THR122",
+      "A:TRP72",
+      "B:ASP71"
+    ],
+    "hbond_details": {
+      "A:ASN128": "ND2-N (3.12A)",
+      "A:ASP70": "O-N (3.31A)",
+      "A:THR122": "OG1-O (3.27A)",
+      "A:TRP72": "NE1-N (3.31A)",
+      "B:ASP71": "OD1-N (3.08A)"
+    },
+    "salt_bridges_res": [
+      "B:ASP71"
+    ],
+    "pi_stack_res": [
+      "B:TRP74(T-shaped)",
+      "B:TRP84(offset)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:TRP121",
+      "A:TRP72",
+      "B:ALA70",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LYS103",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LYS103",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.636
+  },
+  "4RWG_Octreotide_vina": {
+    "n_clr_contacts": 12,
+    "n_ramp1_contacts": 3,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 13,
+    "key_gepant_pct": 61.9,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 4,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:THR125",
+      "A:TYR124"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-O (3.01A)",
+      "A:ASN128": "ND2-O (3.07A)",
+      "A:THR125": "N-O (3.23A)",
+      "A:TYR124": "O-O (3.36A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP72(T-shaped)",
+      "B:TRP74(offset)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:PHE92",
+      "A:TRP121"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:GLY71",
+      "A:PHE92",
+      "A:PHE95",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:PRO85",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.429
+  },
+  "4RWG_Pentagastrin_vina": {
+    "n_clr_contacts": 11,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 5,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:THR122",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-O (2.85A)",
+      "A:ARG38": "NH1-O (2.92A)",
+      "A:ASP70": "O-N (2.81A)",
+      "A:THR122": "N-O (2.95A)",
+      "A:TRP72": "NE1-O (3.35A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(parallel)",
+      "A:TRP72(T-shaped)",
+      "B:TRP74(parallel)"
+    ],
+    "cation_pi_res": [
+      "A:ARG38"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:GLU78",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:THR120",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:GLU78",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.824
+  },
+  "3N7S_Octreotide_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 4,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 15,
+    "key_gepant_pct": 71.4,
+    "n_hbonds": 3,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 4,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 12,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:ASP94"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH1-O (3.05A)",
+      "A:ASN128": "OD1-O (3.17A)",
+      "A:ASP94": "OD2-O (3.32A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(T-shaped)",
+      "A:TRP72(parallel)",
+      "B:TRP74(parallel)",
+      "B:TRP84(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG119"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ASP94",
+      "A:GLY71",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR122",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR122",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.6
+  },
+  "3N7S_Pentagastrin_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 16,
+    "key_gepant_pct": 76.2,
+    "n_hbonds": 4,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 1,
+    "n_cation_pi": 1,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 12,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:TRP72",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH2-O (3.28A)",
+      "A:TRP72": "NE1-O (3.32A)",
+      "B:TRP74": "NE1-N (3.26A)",
+      "B:TRP84": "O-O (3.43A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [
+      "A:ARG38"
+    ],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR122",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:HIS75",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR120",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:HIS75",
+      "B:PRO85",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.65
+  },
+  "6ZHO_Octreotide_vina": {
+    "n_clr_contacts": 15,
+    "n_ramp1_contacts": 2,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 13,
+    "key_gepant_pct": 61.9,
+    "n_hbonds": 1,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 3,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 9,
+    "hbonds_res": [
+      "A:ASN128"
+    ],
+    "hbond_details": {
+      "A:ASN128": "ND2-O (2.92A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "A:TRP121(T-shaped)",
+      "A:TRP72(offset)",
+      "B:TRP74(T-shaped)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:GLY71",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR125",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "clr_contacts": [
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:HIS132",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR125",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ASP71",
+      "B:TRP74"
+    ],
+    "all_contacts": [
+      "A:ARG38",
+      "A:ASN128",
+      "A:ASP70",
+      "A:ASP94",
+      "A:GLY71",
+      "A:HIS132",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:PHE95",
+      "A:THR125",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ASP71",
+      "B:TRP74"
+    ],
+    "telcagepant_pocket_jaccard": 0.455
+  },
+  "6ZHO_Pentagastrin_vina": {
+    "n_clr_contacts": 13,
+    "n_ramp1_contacts": 5,
+    "bridges_heterodimer": true,
+    "n_key_gepant_residues": 16,
+    "key_gepant_pct": 76.2,
+    "n_hbonds": 3,
+    "n_salt_bridges": 0,
+    "n_pi_stack": 2,
+    "n_cation_pi": 0,
+    "n_halogen_bonds": 0,
+    "n_hydrophobic_res": 10,
+    "hbonds_res": [
+      "A:ARG119",
+      "A:LEU34",
+      "A:TRP72"
+    ],
+    "hbond_details": {
+      "A:ARG119": "NH1-N (3.36A)",
+      "A:LEU34": "N-O (3.11A)",
+      "A:TRP72": "NE1-O (3.0A)"
+    },
+    "salt_bridges_res": [],
+    "pi_stack_res": [
+      "B:TRP74(parallel)",
+      "B:TRP84(offset)"
+    ],
+    "cation_pi_res": [],
+    "halogen_res": [],
+    "hydrophobic_res": [
+      "A:ARG38",
+      "A:ILE41",
+      "A:MET42",
+      "A:PHE92",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ARG67",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "clr_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124"
+    ],
+    "ramp1_contacts": [
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "all_contacts": [
+      "A:ARG119",
+      "A:ARG38",
+      "A:ASP70",
+      "A:GLY71",
+      "A:ILE41",
+      "A:LEU34",
+      "A:MET42",
+      "A:PHE92",
+      "A:THR122",
+      "A:THR37",
+      "A:TRP121",
+      "A:TRP72",
+      "A:TYR124",
+      "B:ALA70",
+      "B:ARG67",
+      "B:ASP71",
+      "B:TRP74",
+      "B:TRP84"
+    ],
+    "telcagepant_pocket_jaccard": 0.833
+  }
+}

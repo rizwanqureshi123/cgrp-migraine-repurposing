@@ -1,0 +1,12 @@
+pdb_id,scoring_function,exhaustiveness,ligand,group,heavy_atoms,mw,charge_pH74,torsdof,top1_kcal_mol,top3_mean_kcal_mol,top5_mean_kcal_mol,ligand_efficiency,n_poses,pose_file,elapsed_s
+3N7R,vinardo,16,Loratadine,candidate_small_molecule,27,382.9,0,2,-7.283,-6.772,-6.432,0.2697,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Loratadine_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Desloratadine,candidate_small_molecule,22,310.8,1,0,-7.673,-7.425,-7.184,0.3488,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Desloratadine_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Candesartan,candidate_small_molecule,33,440.5,-2,7,-7.086,-7.063,-6.981,0.2147,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Candesartan_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Sunitinib,candidate_small_molecule,29,398.5,1,7,-6.645,-6.337,-6.122,0.2291,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Sunitinib_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Domperidone,candidate_small_molecule,30,425.9,1,5,-8.574,-8.137,-7.865,0.2858,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Domperidone_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Ketoconazole,candidate_small_molecule,36,531.4,0,7,-6.515,-6.451,-6.41,0.181,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Ketoconazole_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Rimegepant,reference_gepant,39,534.6,1,5,-7.296,-7.135,-7.028,0.1871,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Rimegepant_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Ubrogepant,reference_gepant,40,549.5,0,5,-10.697,-10.095,-10.095,0.2674,3,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Ubrogepant_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Atogepant,reference_gepant,43,603.5,0,5,-10.899,-10.752,-10.104,0.2535,4,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Atogepant_vinardo.pdbqt,0.0
+3N7R,vinardo,16,Telcagepant,reference_gepant,40,566.5,0,5,-7.251,-6.912,-6.745,0.1813,10,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Telcagepant_vinardo.pdbqt,0.0
+3N7R,vinardo,10,Olcegepant,reference_gepant,54,869.6,1,14,-6.161,-6.037,-6.003,0.1141,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7R_Olcegepant_vinardo.pdbqt,112.2

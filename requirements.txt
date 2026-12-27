@@ -1,0 +1,14 @@
+vina>=1.2.7
+rdkit>=2024.3.1
+meeko>=0.6.1
+gemmi>=0.6.5
+biopython>=1.83
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+seaborn>=0.13
+python-docx>=1.1
+Pillow>=10.3
+requests>=2.31
+openpyxl>=3.1

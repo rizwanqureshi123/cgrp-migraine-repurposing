@@ -1,0 +1,13 @@
+pdb_id,scoring_function,ligand,group,heavy_atoms,mw,torsdof,charge_pH74,best_kcal_mol,mean_seed_kcal_mol,sd_seed_kcal_mol,ligand_efficiency,pose_file,n_seeds
+4RWG,vina,Octreotide,candidate_peptide,71,1019.2,22,2,-7.6,-7.541,0.083,0.107,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/4RWG_Octreotide_vina.pdbqt,
+4RWG,vina,Pentagastrin,reference_peptide,54,767.9,22,-1,-7.597,-7.55,0.066,0.1407,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/4RWG_Pentagastrin_vina.pdbqt,
+4RWG,vinardo,Octreotide,candidate_peptide,71,1019.2,22,2,-5.716,-5.579,0.194,0.0805,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/4RWG_Octreotide_vinardo.pdbqt,2.0
+4RWG,vinardo,Pentagastrin,reference_peptide,54,767.9,22,-1,-6.338,-6.226,0.159,0.1174,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/4RWG_Pentagastrin_vinardo.pdbqt,2.0
+3N7S,vina,Octreotide,candidate_peptide,71,1019.2,22,2,-8.447,-8.447,0.0,0.119,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/3N7S_Octreotide_vina.pdbqt,1.0
+3N7S,vina,Pentagastrin,reference_peptide,54,767.9,22,-1,-7.473,-7.473,0.0,0.1384,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/3N7S_Pentagastrin_vina.pdbqt,1.0
+3N7S,vinardo,Octreotide,candidate_peptide,71,1019.2,22,2,-6.677,-6.677,0.0,0.094,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/3N7S_Octreotide_vinardo.pdbqt,1.0
+3N7S,vinardo,Pentagastrin,reference_peptide,54,767.9,22,-1,-6.214,-6.214,0.0,0.1151,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/3N7S_Pentagastrin_vinardo.pdbqt,1.0
+6ZHO,vina,Octreotide,candidate_peptide,71,1019.2,22,2,-9.14,-9.14,0.0,0.1287,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/6ZHO_Octreotide_vina.pdbqt,1.0
+6ZHO,vina,Pentagastrin,reference_peptide,54,767.9,22,-1,-7.759,-7.759,0.0,0.1437,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/6ZHO_Pentagastrin_vina.pdbqt,1.0
+6ZHO,vinardo,Octreotide,candidate_peptide,71,1019.2,22,2,-6.095,-6.095,0.0,0.0858,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/6ZHO_Octreotide_vinardo.pdbqt,1.0
+6ZHO,vinardo,Pentagastrin,reference_peptide,54,767.9,22,-1,-6.252,-6.252,0.0,0.1158,/home/antigravity/hafsa_cgrp_docking/results/peptide/poses/6ZHO_Pentagastrin_vinardo.pdbqt,1.0

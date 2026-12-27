@@ -1,0 +1,162 @@
+{
+  "3N7R": {
+    "pdb_id": "3N7R",
+    "receptor_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7R_clean.pdb",
+    "receptor_pH74_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7R_pH74.pdb",
+    "receptor_pdbqt": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7R_receptor.pdbqt",
+    "native_ligand_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7R_native_ligand.pdb",
+    "native_ligand_name": "N7R",
+    "native_heavy_atoms": 40,
+    "n_clr_res": 92,
+    "n_ramp1_res": 82,
+    "clr_anchors": {
+      "42": "MET",
+      "72": "TRP",
+      "94": "ASP",
+      "119": "ARG",
+      "122": "THR"
+    },
+    "ramp1_anchors": {
+      "67": "ARG",
+      "70": "ALA",
+      "71": "ASP",
+      "74": "TRP",
+      "84": "TRP"
+    },
+    "box_center": [
+      29.188,
+      6.173,
+      88.201
+    ],
+    "ligand_span": [
+      4.973,
+      16.329,
+      8.073
+    ],
+    "box_size": [
+      22.0,
+      26.33,
+      22.0
+    ]
+  },
+  "3N7S": {
+    "pdb_id": "3N7S",
+    "receptor_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7S_clean.pdb",
+    "receptor_pH74_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7S_pH74.pdb",
+    "receptor_pdbqt": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7S_receptor.pdbqt",
+    "native_ligand_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/3N7S_native_ligand.pdb",
+    "native_ligand_name": "3N6",
+    "native_heavy_atoms": 54,
+    "n_clr_res": 94,
+    "n_ramp1_res": 84,
+    "clr_anchors": {
+      "42": "MET",
+      "72": "TRP",
+      "94": "ASP",
+      "119": "ARG",
+      "122": "THR"
+    },
+    "ramp1_anchors": {
+      "67": "ARG",
+      "70": "ALA",
+      "71": "ASP",
+      "74": "TRP",
+      "84": "TRP"
+    },
+    "box_center": [
+      20.776,
+      21.374,
+      72.695
+    ],
+    "ligand_span": [
+      10.262,
+      14.266,
+      14.373
+    ],
+    "box_size": [
+      22.0,
+      24.27,
+      24.37
+    ]
+  },
+  "6ZHO": {
+    "pdb_id": "6ZHO",
+    "receptor_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/6ZHO_clean.pdb",
+    "receptor_pH74_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/6ZHO_pH74.pdb",
+    "receptor_pdbqt": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/6ZHO_receptor.pdbqt",
+    "native_ligand_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/6ZHO_native_ligand.pdb",
+    "native_ligand_name": "QLQ",
+    "native_heavy_atoms": 56,
+    "n_clr_res": 117,
+    "n_ramp1_res": 88,
+    "clr_anchors": {
+      "42": "MET",
+      "72": "TRP",
+      "94": "ASP",
+      "119": "ARG",
+      "122": "THR"
+    },
+    "ramp1_anchors": {
+      "67": "ARG",
+      "70": "ALA",
+      "71": "ASP",
+      "74": "TRP",
+      "84": "TRP"
+    },
+    "box_center": [
+      14.945,
+      24.234,
+      -3.845
+    ],
+    "ligand_span": [
+      12.924,
+      12.096,
+      13.48
+    ],
+    "box_size": [
+      22.92,
+      22.1,
+      23.48
+    ]
+  },
+  "4RWG": {
+    "pdb_id": "4RWG",
+    "receptor_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/4RWG_clean.pdb",
+    "receptor_pH74_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/4RWG_pH74.pdb",
+    "receptor_pdbqt": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/4RWG_receptor.pdbqt",
+    "native_ligand_pdb": "/home/antigravity/hafsa_cgrp_docking/data/receptors/prepared/4RWG_native_ligand.pdb",
+    "native_ligand_name": "CGRP_27-37",
+    "native_heavy_atoms": 85,
+    "n_clr_res": 98,
+    "n_ramp1_res": 87,
+    "clr_anchors": {
+      "42": "MET",
+      "72": "TRP",
+      "94": "ASP",
+      "119": "ARG",
+      "122": "THR"
+    },
+    "ramp1_anchors": {
+      "67": "ARG",
+      "70": "ALA",
+      "71": "ASP",
+      "74": "TRP",
+      "84": "TRP"
+    },
+    "box_center": [
+      -13.822,
+      23.213,
+      30.335
+    ],
+    "ligand_span": [
+      16.38,
+      18.653,
+      15.092
+    ],
+    "box_size": [
+      28.0,
+      28.65,
+      28.0
+    ]
+  }
+}

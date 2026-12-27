@@ -1,0 +1,12 @@
+pdb_id,scoring_function,exhaustiveness,ligand,group,heavy_atoms,mw,charge_pH74,torsdof,top1_kcal_mol,top3_mean_kcal_mol,top5_mean_kcal_mol,ligand_efficiency,n_poses,pose_file,elapsed_s
+3N7S,vina,16,Loratadine,candidate_small_molecule,27,382.9,0,2,-8.872,-8.524,-8.129,0.3286,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Loratadine_vina.pdbqt,5.7
+3N7S,vina,16,Desloratadine,candidate_small_molecule,22,310.8,1,0,-8.918,-8.626,-8.38,0.4054,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Desloratadine_vina.pdbqt,2.7
+3N7S,vina,16,Candesartan,candidate_small_molecule,33,440.5,-2,7,-9.321,-9.256,-9.105,0.2825,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Candesartan_vina.pdbqt,23.7
+3N7S,vina,16,Sunitinib,candidate_small_molecule,29,398.5,1,7,-8.331,-8.081,-7.978,0.2873,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Sunitinib_vina.pdbqt,18.9
+3N7S,vina,16,Domperidone,candidate_small_molecule,30,425.9,1,5,-10.31,-9.858,-9.73,0.3437,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Domperidone_vina.pdbqt,17.6
+3N7S,vina,16,Ketoconazole,candidate_small_molecule,36,531.4,0,7,-9.246,-9.206,-9.033,0.2568,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Ketoconazole_vina.pdbqt,26.6
+3N7S,vina,16,Rimegepant,reference_gepant,39,534.6,1,5,-9.669,-9.542,-9.468,0.2479,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Rimegepant_vina.pdbqt,35.2
+3N7S,vina,16,Ubrogepant,reference_gepant,40,549.5,0,5,-12.187,-11.052,-10.663,0.3047,7,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Ubrogepant_vina.pdbqt,23.7
+3N7S,vina,16,Atogepant,reference_gepant,43,603.5,0,5,-13.026,-12.255,-11.392,0.3029,5,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Atogepant_vina.pdbqt,30.0
+3N7S,vina,16,Telcagepant,reference_gepant,40,566.5,0,5,-9.473,-9.345,-9.18,0.2368,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Telcagepant_vina.pdbqt,25.9
+3N7S,vina,10,Olcegepant,reference_gepant,54,869.6,1,14,-9.808,-9.461,-9.348,0.1816,20,/home/antigravity/hafsa_cgrp_docking/results/small_molecules/poses/3N7S_Olcegepant_vina.pdbqt,92.3

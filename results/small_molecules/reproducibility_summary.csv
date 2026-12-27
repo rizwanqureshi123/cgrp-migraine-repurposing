@@ -1,0 +1,9 @@
+pdb_id,ligand,mean,std,min,max
+3N7R,Candesartan,-8.893,0.225,-9.076,-8.642
+3N7R,Desloratadine,-8.778,0.006,-8.781,-8.771
+3N7R,Domperidone,-10.31,0.021,-10.33,-10.288
+3N7R,Ketoconazole,-9.561,0.057,-9.622,-9.509
+3N7R,Loratadine,-8.444,0.017,-8.458,-8.425
+3N7R,Rimegepant,-9.806,0.057,-9.87,-9.76
+3N7R,Sunitinib,-8.354,0.069,-8.398,-8.275
+3N7R,Telcagepant,-10.454,0.006,-10.46,-10.449
