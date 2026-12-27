@@ -43,6 +43,7 @@ def build_markdown():
     a("**Study Title:** *Evaluation of Potential Lead Compound against Migraine: A Drug Repurposing Approach*  ")
     a("**Student:** Hafsa Habiba (Enrolment # F25MPP001, Faculty of Pharmacy, Department of Basic Medical Sciences, Salim Habib University, Karachi)  ")
     a("**Supervisor:** Dr. Hammad Ahmed | **Co-Supervisors:** Dr. Rizwan Qureshi & Prof. Dr. Mudassar Azhar  ")
+    a("**Ethical Approval:** Approved by Institutional Ethical Review Board (IERB), Salim Habib University — **Ref No: `IERB/SHU/2026/ Study-003/11`** (Dated Nov 19, 2026; valid through Dec 19, 2027; Chair: Prof. Dr. Noor Kamil; approved for Sprague–Dawley **rats only**)  ")
     a("**Computational Analysis Date:** December 27, 2026  ")
     a("")
     a("---")
@@ -215,12 +216,12 @@ def build_markdown():
     a("3. **Tier 2 — Desloratadine (Best De Novo Repurposing Lead with Cleanest Safety):** Exhibits the **highest Ligand Efficiency (0.404)** and **highest QED (0.795)** of all compounds, surpasses Rimegepant in all three Vinardo models, has zero QTc/hepatic risk, and consistently beats Loratadine. Ideal if the PI prioritizes a completely novel, never-previously-established anti-migraine mechanism with an OTC safety profile.")
     a("4. **Tier 3 — Do Not Advance to Animal Studies:** **Ketoconazole** (Vinardo drop, PAINS alert, FDA black-box hepatotoxicity/CYP3A4 inhibition), **Sunitinib** (weakest binder, oncology toxicity), **Loratadine** (inferior to its active metabolite Desloratadine), and **Octreotide** (incompatible with oral dosing unless protocol is switched to subcutaneous injection).")
     a("")
-    a("### 3.2 Helpful Technical Notes Observed in the Draft Synopsis (`Hafsa_Final_Synopsis.pdf`)")
-    a("While aligning the computational analysis with the synopsis, four minor protocol/editorial items were noted that Dr. Hammad Ahmed and Hafsa may wish to correct before Ethical Review Board (ERB) submission:")
-    a("1. **Species Consistency (Page 13 vs. Page 14):** Section 11.4 states *\"Oral administration of all treatments was carried out in mice for ten consecutive days\"*, whereas Section 11.6 specifies **Sprague Dawley rats (150–200 g)**. This should be harmonized to *rats* throughout—and rat allometric dose conversion (`Human dose / 60 kg × 6.2`) should be double-checked against the doses in the Section 11.4 table (which currently correspond to raw human `mg/kg` values, e.g., Candesartan 16 mg / 70 kg = 0.229 mg/kg, rather than rat-equivalent `~1.4 mg/kg` via FDA BSA scaling `Km_human / Km_rat = 37 / 6 ≈ 6.2`).")
-    a("2. **Novel Object Recognition (NOR) Discrimination Index Formula (Page 12):** Currently printed as `DI = Tnovel + Tfamiliar / Tnovel − Tfamiliar`; the standard Lueptow (2017) formula is **`DI = (Tnovel − Tfamiliar) / (Tnovel + Tfamiliar)`** (numerator and denominator were inverted).")
-    a("3. **Forced Swim Test (FST) Cylinder Dimensions for Rats (Page 12):** The listed cylinder (`20 cm height × 10 cm diameter, 7.5 cm water depth`) matches a *mouse* FST cylinder; adult Sprague–Dawley rats (150–200 g) require a larger cylinder (typically `40–50 cm height × 20 cm diameter`, water depth `30 cm`) so their hind paws/tail cannot touch the bottom.")
-    a("4. **Minor Typographical Fixes:** Abstract page 3 reads *\"AutoDock viva\"* → **AutoDock Vina**; Table of Contents page 2 lists page numbers `113`/`114` instead of `13`/`14`; cAMP ELISA kit text on page 13 has an unclosed parenthesis `(USND, following...`.")
+    a("### 3.2 Ethical Approval & Protocol Alignment Notes (`IERB/SHU/2026/ Study-003/11`)")
+    a("The preclinical study has received official ethical clearance from the **Institutional Ethical Review Board (IERB), Salim Habib University** (**Ref No: `IERB/SHU/2026/ Study-003/11`**, dated November 19, 2026; valid through **December 19, 2027**; approved by Prof. Dr. Noor Kamil for **rats only**). Because the IERB requires prior notification and approval before implementing any change in study protocol or methodology, advancing **Candesartan**, **Domperidone**, or **Desloratadine** orally in Sprague–Dawley rats remains **fully within the approved protocol scope**. Four practical items should be harmonized during execution (with IERB amendment notification where applicable):")
+    a("1. **Species Alignment, Rat Logs & Dose Scaling (pp. 13–14):** Section 11.4 mentions *\"mice\"* whereas Section 11.6 and the IERB approval strictly specify **rats only** (Sprague–Dawley, 150–200 g). Harmonize text to *rats* and maintain accurate rat-usage records per IERB conditions. Additionally, verify whether the oral dose table (currently listing raw human `mg/kg` values, e.g., Candesartan 16 mg / 70 kg = 0.229 mg/kg) should be adjusted using FDA body-surface-area rat allometric scaling (`Km_human / Km_rat ≈ 6.2`, i.e., `~1.4 mg/kg` for Candesartan); any dose modification requires prior IERB notification.")
+    a("2. **Novel Object Recognition (NOR) Discrimination Index Formula (p. 12):** Currently printed as `DI = Tnovel + Tfamiliar / Tnovel − Tfamiliar`; compute using the standard Lueptow (2017) formula **`DI = (Tnovel − Tfamiliar) / (Tnovel + Tfamiliar)`** during data analysis.")
+    a("3. **Forced Swim Test (FST) Apparatus Verification for Rats (p. 12):** The listed cylinder (`20 cm height × 10 cm diameter, 7.5 cm water depth`) matches a *mouse* apparatus; ensure a rat-sized cylinder (`~45 cm height × 20 cm diameter`, `30 cm` water depth) is used to maintain animal welfare and valid immobility scoring under the IERB's rats-only approval.")
+    a("4. **Editorial Fixes & Octreotide Route Restriction:** Abstract p. 3: *\"AutoDock viva\"* → **AutoDock Vina**; TOC p. 2 page numbers `113`/`114` → `13`/`14`; close parenthesis on ELISA kit text (p. 13). Do **not** administer **Octreotide** via oral gavage (<1% oral bioavailability); switching to subcutaneous injection would require prior IERB protocol amendment.")
     a("")
     a("---")
     a("")
@@ -342,7 +343,8 @@ def build_docx():
     rs = sub.add_run(
         "Evaluation of Potential Lead Compound against Migraine: A Drug Repurposing Approach\n"
         "Student: Hafsa Habiba (F25MPP001) • Faculty of Pharmacy, Salim Habib University, Karachi\n"
-        "Supervisor: Dr. Hammad Ahmed • Co-Supervisors: Dr. Rizwan Qureshi & Prof. Dr. Mudassar Azhar • December 27, 2026"
+        "Supervisor: Dr. Hammad Ahmed • Co-Supervisors: Dr. Rizwan Qureshi & Prof. Dr. Mudassar Azhar\n"
+        "IERB Approval: Ref No. IERB/SHU/2026/ Study-003/11 (Nov 19, 2026 – Dec 19, 2027; Chair: Prof. Dr. Noor Kamil; Rats Only) • Report Date: Dec 27, 2026"
     )
     rs.font.size = Pt(9.5)
     rs.font.color.rgb = RGBColor(75, 85, 99)
@@ -486,16 +488,19 @@ def build_docx():
     add_styled_table(doc, ["Compound", "MW", "cLogP", "TPSA", "HBD/A", "QED", "Lip.", "PAINS", "Translational Safety Notes"],
                      t5_rows, highlight_rows={0: "DCFCE7", 1: "FEF3C7", 2: "DCFCE7", 4: "FEE2E2", 5: "FEE2E2", 7: "DBEAFE"})
 
-    add_heading(doc, "Recommended Pre-ERB Protocol Corrections for Draft Synopsis", level=2)
+    add_heading(doc, "Ethical Approval (IERB/SHU/2026/ Study-003/11) & Protocol Alignment Notes", level=2)
+    doc.add_paragraph(
+        "Ethical approval for the preclinical rat study was granted by the Institutional Ethical Review Board (IERB), Salim Habib University (Ref No: IERB/SHU/2026/ Study-003/11, dated Nov 19, 2026; valid through Dec 19, 2027; Chair: Prof. Dr. Noor Kamil; approved for rats only). Advancing Candesartan, Domperidone, or Desloratadine orally in Sprague–Dawley rats remains fully within the approved IERB scope. Because the IERB requires prior notification and approval before any protocol modification, the following alignment notes are highlighted for study execution:"
+    )
     notes = [
-        ("Species & Allometric Dose Scaling (pp. 13–14): ",
-         "Section 11.4 mentions 'mice' while Section 11.6 specifies Sprague–Dawley rats (150–200 g). Harmonize to rats and verify FDA body-surface-area allometric dose scaling (Km_human/Km_rat ≈ 6.2; current table lists raw human mg/kg doses)."),
+        ("Species Alignment, Rat Logs & Dose Scaling (pp. 13–14): ",
+         "Section 11.4 mentions 'mice' whereas Section 11.6 and IERB approval specify rats only (Sprague–Dawley, 150–200 g). Harmonize to rats and maintain strict rat-count records per IERB conditions. If adjusting the dose table from raw human mg/kg to FDA BSA rat-equivalent scaling (Km_human/Km_rat ≈ 6.2), notify the IERB in advance."),
         ("Novel Object Recognition Formula (p. 12): ",
-         "Correct DI formula to DI = (Tnovel − Tfamiliar) / (Tnovel + Tfamiliar) (numerator/denominator are inverted in the draft)."),
-        ("Forced Swim Test Apparatus (p. 12): ",
-         "Listed cylinder (20 cm × 10 cm, 7.5 cm water) is sized for mice; adult rats require ~45 cm × 20 cm with 30 cm water depth."),
-        ("Minor Editorial Fixes: ",
-         "Abstract p. 3: 'AutoDock viva' → 'AutoDock Vina'; Table of Contents p. 2 page numbers 113/114 → 13/14; close parenthesis on ELISA kit description (p. 13)."),
+         "Apply the standard formula DI = (Tnovel − Tfamiliar) / (Tnovel + Tfamiliar) during analysis (numerator/denominator were inverted in the synopsis text)."),
+        ("Forced Swim Test Apparatus for Rats (p. 12): ",
+         "Listed cylinder (20 × 10 cm, 7.5 cm water) is mouse-sized; verify use of a rat-appropriate cylinder (~45 × 20 cm, 30 cm water depth) consistent with the IERB's rats-only approval."),
+        ("Editorial Fixes & Octreotide Route Restriction: ",
+         "Correct 'AutoDock viva' → 'AutoDock Vina' (p. 3), TOC page numbers 113/114 → 13/14 (p. 2), and unclosed ELISA parenthesis (p. 13). Do not dose Octreotide orally (<1% oral bioavailability; subcutaneous administration would require a prior IERB protocol amendment)."),
     ]
     for nb, nt in notes:
         p = doc.add_paragraph(style="List Bullet")

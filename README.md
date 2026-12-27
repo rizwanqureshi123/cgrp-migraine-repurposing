@@ -1,6 +1,7 @@
 # In Silico Drug Repurposing Against Human CGRP Receptor (CLR–RAMP1) for Migraine
 
 [![Live 3D Pose Viewer](https://img.shields.io/badge/Interactive%203D%20Viewer-Live%20GitHub%20Pages-7c3aed)](https://rizwanqureshi123.github.io/cgrp-migraine-repurposing/)
+[![IERB Approved](https://img.shields.io/badge/IERB%20Approved-SHU%2F2026%2FStudy--003%2F11-16a34a)](#ethical-approval)
 [![Protocol Validation](https://img.shields.io/badge/Redocking%20RMSD-0.41%E2%80%931.25%20%C3%85-brightgreen)](#2-protocol-validation)
 [![Docking Engine](https://img.shields.io/badge/AutoDock%20Vina-1.2.7%20%2B%20Vinardo-blue)](#reproducing-the-pipeline)
 [![Target](https://img.shields.io/badge/Target-Human%20CLR%E2%80%93RAMP1%20(3N7R%2C%203N7S%2C%206ZHO%2C%204RWG)-orange)](#1-study-overview)
@@ -12,6 +13,7 @@ Faculty of Pharmacy, Department of Basic Medical Sciences, **Salim Habib Univers
 - **Student:** Hafsa Habiba
 - **Supervisor:** Dr. Hammad Ahmed
 - **Co-Supervisors:** Dr. Rizwan Qureshi & Prof. Dr. Mudassar Azhar
+- **Ethical Approval:** Institutional Ethical Review Board (IERB), Salim Habib University — **Ref No: `IERB/SHU/2026/ Study-003/11`** (Nov 19, 2026 – Dec 19, 2027; Chair: Prof. Dr. Noor Kamil; approved for rats only)
 
 ---
 
@@ -124,4 +126,11 @@ python3 scripts/08_build_3d_viewer.py
 python3 scripts/09_generate_reports.py
 ```
 
-Open `docs/index.html` directly in any modern browser to orbit all 13 docked CLR–RAMP1 complexes offline.
+Open `docs/index.html` directly in any modern browser (or visit the [Live GitHub Pages Viewer](https://rizwanqureshi123.github.io/cgrp-migraine-repurposing/)) to orbit all 13 docked CLR–RAMP1 complexes.
+
+---
+
+## Ethical Approval
+
+The downstream preclinical animal component of this study (*"Evaluation of Potential Lead Compound against Migraine: A Drug Repurposing Approach"*) has been reviewed and approved by the **Institutional Ethical Review Board (IERB), Salim Habib University, Karachi, Pakistan** (**Ref No: `IERB/SHU/2026/ Study-003/11`**, dated November 19, 2026; valid through **December 19, 2027**; Chairperson: Prof. Dr. Noor Kamil; approved for **rats only**, Principal Investigator: Dr. Hammad Ahmed). Any protocol or dosing modification requires prior IERB notification and approval.
+
