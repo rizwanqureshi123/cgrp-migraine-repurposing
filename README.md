@@ -1,5 +1,6 @@
 # In Silico Drug Repurposing Against Human CGRP Receptor (CLR–RAMP1) for Migraine
 
+[![Live 3D Pose Viewer](https://img.shields.io/badge/Interactive%203D%20Viewer-Live%20GitHub%20Pages-7c3aed)](https://rizwanqureshi123.github.io/cgrp-migraine-repurposing/)
 [![Protocol Validation](https://img.shields.io/badge/Redocking%20RMSD-0.41%E2%80%931.25%20%C3%85-brightgreen)](#2-protocol-validation)
 [![Docking Engine](https://img.shields.io/badge/AutoDock%20Vina-1.2.7%20%2B%20Vinardo-blue)](#reproducing-the-pipeline)
 [![Target](https://img.shields.io/badge/Target-Human%20CLR%E2%80%93RAMP1%20(3N7R%2C%203N7S%2C%206ZHO%2C%204RWG)-orange)](#1-study-overview)
